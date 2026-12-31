@@ -13,5 +13,10 @@ HEO means improving your sleep, food, movement, focus, calm and long-term health
 - [How to feel calmer: 10 simple habits](https://ckgiri.github.io/HumanEngineOptimization/calm.html): Slow breathing, nature, friends, less social media: 10 habits for stress and low mood, with sources.
 - [How to live longer: 10 simple habits](https://ckgiri.github.io/HumanEngineOptimization/long-life.html): How to live longer: smoking, blood pressure, vaccines, teeth and 6 more habits with the evidence for each one.
 - [25 popular health claims, checked](https://ckgiri.github.io/HumanEngineOptimization/claims.html)
+- [हिन्दी](https://ckgiri.github.io/HumanEngineOptimization/hi.html)
+- [Español](https://ckgiri.github.io/HumanEngineOptimization/es.html)
+- [Português](https://ckgiri.github.io/HumanEngineOptimization/pt.html)
+- [Français](https://ckgiri.github.io/HumanEngineOptimization/fr.html)
+- [Deutsch](https://ckgiri.github.io/HumanEngineOptimization/de.html)
 - [All habits as JSON](https://ckgiri.github.io/HumanEngineOptimization/data/habits.json)
 - [Source on GitHub](https://github.com/ckgiri/HumanEngineOptimization)

@@ -2,6 +2,8 @@
 
 <h1 align="center">Human Engine Optimization (HEO)</h1>
 
+<p align="center"><b>English</b> · <a href="translations/README.hi.md">हिन्दी</a> · <a href="translations/README.es.md">Español</a> · <a href="translations/README.pt.md">Português</a> · <a href="translations/README.fr.md">Français</a> · <a href="translations/README.de.md">Deutsch</a></p>
+
 <p align="center"><b>HEO (Human Engine Optimization) is SEO for your body and mind: simple health habits to sleep better, eat well, move more, focus and stay calm.</b><br>Each one tells you what to do, why it helps, and how sure the science is.</p>
 
 <p align="center">
