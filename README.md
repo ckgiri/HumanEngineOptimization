@@ -19,6 +19,10 @@
   <a href="print/weekly-tracker.pdf">Print the tracker</a>
 </p>
 
+<p align="center"><a href="https://ckgiri.github.io/HumanEngineOptimization/"><img src="assets/demo.gif" alt="The web page: press Pick one for me, get the habit Walk a little more than today, tick it, and the count goes from 11 to 12 of 60" width="720"></a></p>
+
+<p align="center">Press <b>Pick one for me</b> on the <a href="https://ckgiri.github.io/HumanEngineOptimization/">web page</a> and get one habit to start with. Free, no sign-up.</p>
+
 ## What is Human Engine Optimization?
 
 We spend hours making websites better for search engines and AI. Most of us spend far less time on the engine we live in.
