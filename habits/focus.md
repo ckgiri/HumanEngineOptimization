@@ -1,12 +1,27 @@
 <p align="center"><img src="../assets/focus.svg" alt="Focus: The control panel" width="100%"></p>
 
-# Focus: 5 simple habits
+# How to focus and learn better: 10 simple habits
 
-Focus is mostly about removing things that pull you away. These habits are for work, study and a calmer head.
+Focus is mostly about removing things that pull you away. These habits help you work, study and remember more.
 
 **Pick one. Keep it for two weeks. Then add the next.**
 
-## 21. Turn off notifications
+- [Turn off notifications](#31-turn-off-notifications)
+- [Do one thing at a time](#32-do-one-thing-at-a-time)
+- [Take short breaks](#33-take-short-breaks)
+- [Learn by testing yourself](#34-learn-by-testing-yourself)
+- [Space out your learning](#35-space-out-your-learning)
+- [Turn off mobile internet for a while](#36-turn-off-mobile-internet-for-a-while)
+- [Write tomorrow's list before bed](#37-write-tomorrows-list-before-bed)
+- [Track one goal where you can see it](#38-track-one-goal-where-you-can-see-it)
+- [Move before you study](#39-move-before-you-study)
+- [Tie a new habit to an old one](#40-tie-a-new-habit-to-an-old-one)
+
+<p align="center"><img src="../assets/learning-loop.svg" alt="Learn, test, sleep, repeat" width="100%"></p>
+
+<p align="center"><img src="../assets/habit-days.svg" alt="A new habit takes about two months. The 21 day rule is a myth" width="100%"></p>
+
+## 31. Turn off notifications
 
 **Do this:** Allow calls and messages from people who matter. Turn off everything else.
 
@@ -20,7 +35,7 @@ Focus is mostly about removing things that pull you away. These habits are for w
 
 > **Be careful:** Keep emergency contacts, alarms and health apps on.
 
-## 22. Do one thing at a time
+## 32. Do one thing at a time
 
 **Do this:** Choose one task, close the other tabs and work on it for 25 minutes. Write other ideas on paper for later.
 
@@ -34,7 +49,7 @@ Focus is mostly about removing things that pull you away. These habits are for w
 
 > **Be careful:** If you have ADHD, shorter blocks may suit you better.
 
-## 23. Take short breaks
+## 33. Take short breaks
 
 **Do this:** Stand up, stretch or look out of the window for a few minutes. After very hard work, take more than 10 minutes.
 
@@ -48,7 +63,7 @@ Focus is mostly about removing things that pull you away. These habits are for w
 
 > **Be careful:** Scrolling on your phone can turn a short break into a long one.
 
-## 24. Learn by testing yourself
+## 34. Learn by testing yourself
 
 **Do this:** Close the book and write down what you remember. Then check what you missed.
 
@@ -62,22 +77,92 @@ Focus is mostly about removing things that pull you away. These habits are for w
 
 > **Be careful:** It feels harder than reading again. That is normal.
 
-## 25. Spend 2 hours a week in nature
+## 35. Space out your learning
 
-**Do this:** A park, a beach or a forest. One long visit or many short ones both count.
+**Do this:** Study for 20 minutes today, again in two days and again next week. Do not put it all in one evening.
 
-**Why it helps:** Green places give your mind a rest and usually get you walking.
+**Why it helps:** Each return makes the memory last longer.
 
-**The proof:** 19,806 people in England: those with 2 hours or more a week were more likely to report good health and well-being. It was a survey, so healthy people may simply go out more. [White, Scientific Reports, 2019](https://pubmed.ncbi.nlm.nih.gov/31197192/)
+**The proof:** 317 experiments put together: spreading study over time beat learning everything at once. [Cepeda, Psychological Bulletin, 2006](https://pubmed.ncbi.nlm.nih.gov/16719566/)
 
 | Evidence | Time | Cost |
 |---|---|---|
-| Early | 2 hours a week | Free |
+| Strong | Same total time | Free |
 
-> **Be careful:** Check for ticks after walking in long grass.
+> **Be careful:** For an exam tomorrow, sleep still helps more than a whole night of study.
+
+## 36. Turn off mobile internet for a while
+
+**Do this:** Block the internet on your phone for part of the day. Calls and texts still work, and so does your computer.
+
+**Why it helps:** The feed is no longer in your pocket, so your time goes to people, movement and rest.
+
+**The proof:** A 2-week trial: people who blocked mobile internet had better attention and mood, and 91% got better in at least one area. [Castelo, PNAS Nexus, 2025](https://pubmed.ncbi.nlm.nih.gov/39967678/)
+
+| Evidence | Time | Cost |
+|---|---|---|
+| Early | 2 minutes, once | Free |
+
+> **Be careful:** Tell your family first, and keep maps and tickets saved offline.
+
+## 37. Write tomorrow's list before bed
+
+**Do this:** Spend 5 minutes writing the exact tasks for the next few days. Then close the notebook.
+
+**Why it helps:** Once a task is on paper, your head can stop repeating it.
+
+**The proof:** 57 young adults in a sleep lab: those who wrote a to-do list fell asleep faster than those who wrote about finished work. [Scullin, 2018](https://pubmed.ncbi.nlm.nih.gov/29058942/)
+
+| Evidence | Time | Cost |
+|---|---|---|
+| Early | 5 minutes | Free |
+
+> **Be careful:** If lists make you worry more, write them after dinner.
+
+## 38. Track one goal where you can see it
+
+**Do this:** Put a mark on a calendar each day you do it. Tell one friend about it.
+
+**Why it helps:** Seeing your progress shows you early when you slip.
+
+**The proof:** 138 trials with 19,951 people: checking progress helped people reach goals. It worked better when they wrote it down or told others. [Harkin, Psychological Bulletin, 2016](https://pubmed.ncbi.nlm.nih.gov/26479070/)
+
+| Evidence | Time | Cost |
+|---|---|---|
+| Strong | 1 minute | Free |
+
+> **Be careful:** Track one or two things. Tracking everything gets tiring. Skip food tracking if you have had an eating disorder.
+
+## 39. Move before you study
+
+**Do this:** Take a brisk 10 to 20 minute walk before hard thinking.
+
+**Why it helps:** Movement wakes up your body and brain.
+
+**The proof:** 79 studies put together: one exercise session gave a small lift in thinking, during and after it. [Chang, Brain Research, 2012](https://pubmed.ncbi.nlm.nih.gov/22480735/)
+
+| Evidence | Time | Cost |
+|---|---|---|
+| Medium | 10 to 20 minutes | Free |
+
+> **Be careful:** The effect is small. Think of it as a bonus on top of the walk.
+
+## 40. Tie a new habit to an old one
+
+**Do this:** Choose something you already do every day, such as making coffee. Do the new habit right after it, in the same place.
+
+**Why it helps:** The old habit reminds you, so you do not have to remember.
+
+**The proof:** 20 studies with 2,601 people: habits often took about two months to form. Morning habits and habits people chose themselves were stronger. [Singh, Healthcare, 2024](https://pubmed.ncbi.nlm.nih.gov/39685110/)
+
+| Evidence | Time | Cost |
+|---|---|---|
+| Medium | No extra time | Free |
+
+> **Be careful:** Slow progress is normal. One missed day does not break a habit.
 
 ---
 
-[What do Strong, Medium and Early mean?](../README.md#how-sure-are-we) · [Next: Long life](long-life.md) · [Back to the start](../README.md)
+[What do Strong, Medium and Early mean?](../README.md#how-sure-are-we) · [Popular health claims, checked](../guides/health-claims-checked.md) · [Next: Calm](calm.md) · [Back to the start](../README.md)
 
 This page is general information. It does not replace your doctor.

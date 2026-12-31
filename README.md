@@ -1,55 +1,70 @@
-<p align="center"><img src="assets/banner.svg" alt="Human Engine Optimization: 30 simple habits, each with a source" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Human Engine Optimization: 60 simple health habits, each with a source" width="100%"></p>
 
 <h1 align="center">Human Engine Optimization (HEO)</h1>
 
-<p align="center">30 simple habits for better sleep, food, movement, focus and a longer life.<br>Each one tells you what to do, why it helps, and how sure the science is.</p>
+<p align="center"><b>60 simple health habits with real evidence, for better sleep, food, movement, focus, calm and a longer life.</b><br>Each one tells you what to do, why it helps, and how sure the science is.</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome"></a>
+  <a href="https://ckgiri.github.io/HumanEngineOptimization/"><img src="https://img.shields.io/badge/web%20page-open-14213A.svg" alt="Open the web page"></a>
 </p>
 
 <p align="center">
   <a href="https://ckgiri.github.io/HumanEngineOptimization/"><b>Open the web page</b></a> ·
   <a href="#start-with-one-of-these-five">Start here</a> ·
-  <a href="#all-30-habits">All 30 habits</a> ·
-  <a href="print/weekly-tracker.pdf">Print the tracker</a> ·
-  <a href="#questions-people-ask">Questions</a>
+  <a href="#all-60-habits">All 60 habits</a> ·
+  <a href="guides/health-claims-checked.md">25 health claims, checked</a> ·
+  <a href="guides/for-programmers.md">For programmers</a> ·
+  <a href="print/weekly-tracker.pdf">Print the tracker</a>
 </p>
 
-## What is HEO?
+## What is Human Engine Optimization?
 
 We spend hours making websites better for search engines and AI. Most of us spend far less time on the engine we live in.
 
 <p align="center"><img src="assets/seo-geo-heo.svg" alt="SEO: Google finds you. GEO: AI mentions you. HEO: you feel better." width="100%"></p>
 
-**Human Engine Optimization** means taking care of your body and mind with small daily habits that have real evidence behind them. No expensive products, no 5 am club, no perfect days.
+**Human Engine Optimization (HEO)** means taking care of your body and mind with small daily habits that have real evidence behind them. No expensive products, no 5 am club, no perfect days.
+
+**On this page**
+
+- [Start with one of these five](#start-with-one-of-these-five)
+- [The six parts of your engine](#the-six-parts-of-your-engine)
+- [What a good day looks like](#what-a-good-day-looks-like)
+- [Your first 8 weeks](#your-first-8-weeks)
+- [All 60 habits](#all-60-habits)
+- [Popular health claims, checked](#popular-health-claims-checked)
+- [How sure are we?](#how-sure-are-we)
+- [Questions people ask](#questions-people-ask)
 
 ## Start with one of these five
 
-Do not try all 30. Pick **one**, keep it for two weeks, then come back.
+Do not try all 60. Pick **one**, keep it for two weeks, then come back.
 
 | | Habit | Why this one |
 |---|---|---|
-| 1 | [Stop smoking, at any age](habits/long-life.md#26-stop-smoking-at-any-age) | If you smoke, nothing else here comes close |
-| 2 | [Know your blood pressure](habits/long-life.md#28-know-your-blood-pressure) | High blood pressure usually has no signs |
-| 3 | [Walk a little more than today](habits/movement.md#14-walk-a-little-more-than-today) | Free, and the first extra steps help most |
+| 1 | [Stop smoking, at any age](habits/long-life.md#51-stop-smoking-at-any-age) | If you smoke, nothing else here comes close |
+| 2 | [Know your blood pressure](habits/long-life.md#53-know-your-blood-pressure) | High blood pressure usually has no signs |
+| 3 | [Walk a little more than today](habits/movement.md#21-walk-a-little-more-than-today) | Free, and the first extra steps help most |
 | 4 | [Get up at the same time every day](habits/sleep.md#1-get-up-at-the-same-time-every-day) | It makes every other sleep habit easier |
-| 5 | [Eat more fiber](habits/food.md#7-eat-more-fiber) | One bowl of beans or oats is a good start |
+| 5 | [Eat more fiber](habits/food.md#11-eat-more-fiber) | One bowl of beans or oats is a good start |
 
-This top five is our opinion. The studies behind each habit are on its page.
+This top five is our opinion. The studies behind each habit are on its page. Not sure? See [where to start](guides/where-to-start.md) for students, parents, night workers, people over 60 and more.
 
-## The five parts of your engine
+## The six parts of your engine
 
-<p align="center"><img src="assets/engine-map.svg" alt="A human body with five parts marked: sleep, focus, food, long life and movement" width="100%"></p>
+<p align="center"><img src="assets/engine-map.svg" alt="A human body with six parts marked: sleep, focus, calm, food, long life and movement" width="100%"></p>
 
 | If you | Go to |
 |---|---|
 | Wake up tired | [Sleep](habits/sleep.md) |
 | Want to eat better without a diet | [Food](habits/food.md) |
 | Sit most of the day | [Movement](habits/movement.md) |
-| Cannot concentrate | [Focus](habits/focus.md) |
+| Cannot concentrate, or forget what you study | [Focus](habits/focus.md) |
+| Feel stressed, low or alone | [Calm](habits/calm.md) |
 | Want to stay healthy for many years | [Long life](habits/long-life.md) |
+| Want to know why any of this works | [How your engine works](guides/how-your-engine-works.md) |
 
 ## What a good day looks like
 
@@ -57,9 +72,23 @@ This top five is our opinion. The studies behind each habit are on its page.
 
 Nobody does all of this every day. Two or three of these on a normal day is already good.
 
-## All 30 habits
+## Your first 8 weeks
+
+<p align="center"><img src="assets/eight-weeks.svg" alt="Eight week plan: wake-up time, walk, fiber, then focus" width="100%"></p>
+
+One new habit every two weeks is slow on purpose. After 8 weeks you have four habits that stay, which beats ten that last until Friday.
+
+If a week goes badly, repeat it. A review of 20 studies found that a new habit often takes [about two months](https://pubmed.ncbi.nlm.nih.gov/39685110/), and some people need much longer.
+
+## All 60 habits
+
+Every habit has its own short text with the steps, the study, the time, the cost and who should be careful.
 
 ### Sleep
+
+<p align="center"><img src="assets/sleep.svg" alt="Sleep: Same wake-up time, 7 hours or more, No late coffee, Dim evenings, Short naps, Check loud snoring" width="100%"></p>
+
+Sleep is when your body repairs itself and your brain sorts the day. Start here if you are tired most days.
 
 | | Habit | Time | Evidence |
 |---|---|---|---|
@@ -69,50 +98,130 @@ Nobody does all of this every day. Two or three of these on a normal day is alre
 | 4 | [Bright days, dim evenings](habits/sleep.md#4-bright-days-dim-evenings) | 10 minutes or more | Medium |
 | 5 | [Take a warm shower 1 to 2 hours before bed](habits/sleep.md#5-take-a-warm-shower-1-to-2-hours-before-bed) | 10 minutes | Early |
 | 6 | [Bad sleep for months? Ask about CBT-I](habits/sleep.md#6-bad-sleep-for-months-ask-about-cbt-i) | A few weeks | Strong |
+| 7 | [Nap early and keep it short](habits/sleep.md#7-nap-early-and-keep-it-short) | 10 to 20 minutes | Medium |
+| 8 | [Read paper in place of a bright screen in bed](habits/sleep.md#8-read-paper-in-place-of-a-bright-screen-in-bed) | No extra time | Early |
+| 9 | [Skip the drink before bed](habits/sleep.md#9-skip-the-drink-before-bed) | No extra time | Medium |
+| 10 | [Get loud snoring checked](habits/sleep.md#10-get-loud-snoring-checked) | 1 visit | Medium |
+
+<p align="center"><img src="assets/body-clock.svg" alt="A 24 hour body clock with daylight, coffee, dim light and sleep times" width="100%"></p>
 
 ### Food
 
+<p align="center"><img src="assets/food.svg" alt="Food: More fiber, Less salt, Beans for red meat, 5 fruit and vegetables, Whole grains, No sweet drinks" width="100%"></p>
+
+You do not need a strict diet. Small swaps you can keep for years are worth more than a perfect month.
+
 | | Habit | Time | Evidence |
 |---|---|---|---|
-| 7 | [Eat more fiber](habits/food.md#7-eat-more-fiber) | No extra time | Strong |
-| 8 | [Use less salt](habits/food.md#8-use-less-salt) | No extra time | Strong |
-| 9 | [Cook simple food more often](habits/food.md#9-cook-simple-food-more-often) | 20 minutes | Early |
-| 10 | [Eat 5 portions of fruit and vegetables](habits/food.md#10-eat-5-portions-of-fruit-and-vegetables) | 5 minutes | Medium |
-| 11 | [Cook with olive oil, eat like the Mediterranean](habits/food.md#11-cook-with-olive-oil-eat-like-the-mediterranean) | No extra time | Medium |
-| 12 | [Eat a small handful of nuts](habits/food.md#12-eat-a-small-handful-of-nuts) | 1 minute | Medium |
-| 13 | [Swap sweet drinks for water](habits/food.md#13-swap-sweet-drinks-for-water) | No extra time | Medium |
+| 11 | [Eat more fiber](habits/food.md#11-eat-more-fiber) | No extra time | Strong |
+| 12 | [Use less salt](habits/food.md#12-use-less-salt) | No extra time | Strong |
+| 13 | [Cook simple food more often](habits/food.md#13-cook-simple-food-more-often) | 20 minutes | Early |
+| 14 | [Eat 5 portions of fruit and vegetables](habits/food.md#14-eat-5-portions-of-fruit-and-vegetables) | 5 minutes | Medium |
+| 15 | [Cook with olive oil, eat like the Mediterranean](habits/food.md#15-cook-with-olive-oil-eat-like-the-mediterranean) | No extra time | Medium |
+| 16 | [Eat a small handful of nuts](habits/food.md#16-eat-a-small-handful-of-nuts) | 1 minute | Medium |
+| 17 | [Swap sweet drinks for water](habits/food.md#17-swap-sweet-drinks-for-water) | No extra time | Medium |
+| 18 | [Swap red and processed meat for beans or fish](habits/food.md#18-swap-red-and-processed-meat-for-beans-or-fish) | No extra time | Medium |
+| 19 | [Choose whole grains](habits/food.md#19-choose-whole-grains) | No extra time | Medium |
+| 20 | [Eat some fermented food](habits/food.md#20-eat-some-fermented-food) | No extra time | Early |
 
 ### Movement
 
+<p align="center"><img src="assets/move.svg" alt="Movement: More steps, 150 minutes a week, Strength twice, One-minute bursts, Balance, Play a sport" width="100%"></p>
+
+You do not need a gym. Walking, stairs and a few strength exercises at home cover most of this page.
+
 | | Habit | Time | Evidence |
 |---|---|---|---|
-| 14 | [Walk a little more than today](habits/movement.md#14-walk-a-little-more-than-today) | 10 minutes | Medium |
-| 15 | [Move for 150 minutes a week](habits/movement.md#15-move-for-150-minutes-a-week) | 30 minutes | Strong |
-| 16 | [Train your muscles twice a week](habits/movement.md#16-train-your-muscles-twice-a-week) | 15 to 30 minutes, twice a week | Medium |
-| 17 | [Hurry for one minute, three times a day](habits/movement.md#17-hurry-for-one-minute-three-times-a-day) | 3 minutes | Medium |
-| 18 | [Sit all day? Move more after work](habits/movement.md#18-sit-all-day-move-more-after-work) | Up to 60 minutes | Medium |
-| 19 | [Practice your balance](habits/movement.md#19-practice-your-balance) | 2 minutes | Strong |
-| 20 | [Break up long sitting with short walks](habits/movement.md#20-break-up-long-sitting-with-short-walks) | A few minutes each hour | Early |
+| 21 | [Walk a little more than today](habits/movement.md#21-walk-a-little-more-than-today) | 10 minutes | Medium |
+| 22 | [Move for 150 minutes a week](habits/movement.md#22-move-for-150-minutes-a-week) | 30 minutes | Strong |
+| 23 | [Train your muscles twice a week](habits/movement.md#23-train-your-muscles-twice-a-week) | 15 to 30 minutes, twice a week | Medium |
+| 24 | [Hurry for one minute, three times a day](habits/movement.md#24-hurry-for-one-minute-three-times-a-day) | 3 minutes | Medium |
+| 25 | [Sit all day? Move more after work](habits/movement.md#25-sit-all-day-move-more-after-work) | Up to 60 minutes | Medium |
+| 26 | [Practice your balance](habits/movement.md#26-practice-your-balance) | 2 minutes | Strong |
+| 27 | [Break up long sitting with short walks](habits/movement.md#27-break-up-long-sitting-with-short-walks) | A few minutes each hour | Early |
+| 28 | [Play a sport you enjoy](habits/movement.md#28-play-a-sport-you-enjoy) | 1 hour a week | Medium |
+| 29 | [Walk or cycle part of your trip](habits/movement.md#29-walk-or-cycle-part-of-your-trip) | 10 to 30 minutes | Medium |
+| 30 | [Get properly out of breath once a week](habits/movement.md#30-get-properly-out-of-breath-once-a-week) | 20 to 30 minutes | Medium |
+
+<p align="center"><img src="assets/steps.svg" alt="Bar chart: the first extra steps lower the risk most" width="100%"></p>
 
 ### Focus
 
+<p align="center"><img src="assets/focus.svg" alt="Focus: No notifications, One task, Test yourself, Space your learning, Phone internet off, Track one goal" width="100%"></p>
+
+Focus is mostly about removing things that pull you away. These habits help you work, study and remember more.
+
 | | Habit | Time | Evidence |
 |---|---|---|---|
-| 21 | [Turn off notifications](habits/focus.md#21-turn-off-notifications) | 5 minutes, once | Early |
-| 22 | [Do one thing at a time](habits/focus.md#22-do-one-thing-at-a-time) | 25 minutes | Early |
-| 23 | [Take short breaks](habits/focus.md#23-take-short-breaks) | 5 minutes | Medium |
-| 24 | [Learn by testing yourself](habits/focus.md#24-learn-by-testing-yourself) | 10 minutes | Medium |
-| 25 | [Spend 2 hours a week in nature](habits/focus.md#25-spend-2-hours-a-week-in-nature) | 2 hours a week | Early |
+| 31 | [Turn off notifications](habits/focus.md#31-turn-off-notifications) | 5 minutes, once | Early |
+| 32 | [Do one thing at a time](habits/focus.md#32-do-one-thing-at-a-time) | 25 minutes | Early |
+| 33 | [Take short breaks](habits/focus.md#33-take-short-breaks) | 5 minutes | Medium |
+| 34 | [Learn by testing yourself](habits/focus.md#34-learn-by-testing-yourself) | 10 minutes | Medium |
+| 35 | [Space out your learning](habits/focus.md#35-space-out-your-learning) | Same total time | Strong |
+| 36 | [Turn off mobile internet for a while](habits/focus.md#36-turn-off-mobile-internet-for-a-while) | 2 minutes, once | Early |
+| 37 | [Write tomorrow's list before bed](habits/focus.md#37-write-tomorrows-list-before-bed) | 5 minutes | Early |
+| 38 | [Track one goal where you can see it](habits/focus.md#38-track-one-goal-where-you-can-see-it) | 1 minute | Strong |
+| 39 | [Move before you study](habits/focus.md#39-move-before-you-study) | 10 to 20 minutes | Medium |
+| 40 | [Tie a new habit to an old one](habits/focus.md#40-tie-a-new-habit-to-an-old-one) | No extra time | Medium |
+
+<p align="center"><img src="assets/learning-loop.svg" alt="Learn, test, sleep, repeat" width="100%"></p>
+
+### Calm
+
+<p align="center"><img src="assets/calm.svg" alt="Calm: Slow breathing, Time in nature, Close people, Less social media, A hobby, Under 55 work hours" width="100%"></p>
+
+An engine that never cools down breaks early. These habits help with stress, low mood and lonely weeks.
+
+| | Habit | Time | Evidence |
+|---|---|---|---|
+| 41 | [Spend 2 hours a week in nature](habits/calm.md#41-spend-2-hours-a-week-in-nature) | 2 hours a week | Early |
+| 42 | [Stay close to people](habits/calm.md#42-stay-close-to-people) | 15 minutes | Medium |
+| 43 | [Breathe out slowly for 5 minutes](habits/calm.md#43-breathe-out-slowly-for-5-minutes) | 5 minutes | Early |
+| 44 | [Try 10 minutes of meditation](habits/calm.md#44-try-10-minutes-of-meditation) | 10 minutes | Strong |
+| 45 | [Move when your mood is low](habits/calm.md#45-move-when-your-mood-is-low) | 10 to 30 minutes | Medium |
+| 46 | [Take a week off social media](habits/calm.md#46-take-a-week-off-social-media) | Gives time back | Early |
+| 47 | [Write down three good things](habits/calm.md#47-write-down-three-good-things) | 3 minutes | Medium |
+| 48 | [Keep a hobby](habits/calm.md#48-keep-a-hobby) | 1 hour a week | Medium |
+| 49 | [Keep work under 55 hours a week](habits/calm.md#49-keep-work-under-55-hours-a-week) | Gives time back | Medium |
+| 50 | [Low for two weeks? Ask for help early](habits/calm.md#50-low-for-two-weeks-ask-for-help-early) | A few weeks | Strong |
 
 ### Long life
 
+<p align="center"><img src="assets/long.svg" alt="Long life: No smoking, Blood pressure, Cholesterol, Vaccines, Teeth, Health checks" width="100%"></p>
+
+These ten protect you from the biggest risks. Most of them need one decision or one appointment. They ask little of you each day.
+
 | | Habit | Time | Evidence |
 |---|---|---|---|
-| 26 | [Stop smoking, at any age](habits/long-life.md#26-stop-smoking-at-any-age) | One decision | Strong |
-| 27 | [Drink less alcohol](habits/long-life.md#27-drink-less-alcohol) | No extra time | Medium |
-| 28 | [Know your blood pressure](habits/long-life.md#28-know-your-blood-pressure) | 5 minutes | Strong |
-| 29 | [Stay close to people](habits/long-life.md#29-stay-close-to-people) | 15 minutes | Medium |
-| 30 | [Go to your health checks](habits/long-life.md#30-go-to-your-health-checks) | 1 visit | Strong |
+| 51 | [Stop smoking, at any age](habits/long-life.md#51-stop-smoking-at-any-age) | One decision | Strong |
+| 52 | [Drink less alcohol](habits/long-life.md#52-drink-less-alcohol) | No extra time | Medium |
+| 53 | [Know your blood pressure](habits/long-life.md#53-know-your-blood-pressure) | 5 minutes | Strong |
+| 54 | [Go to your health checks](habits/long-life.md#54-go-to-your-health-checks) | 1 visit | Strong |
+| 55 | [Measure your waist](habits/long-life.md#55-measure-your-waist) | 2 minutes | Medium |
+| 56 | [Know your cholesterol](habits/long-life.md#56-know-your-cholesterol) | 1 visit | Strong |
+| 57 | [Keep your vaccines up to date](habits/long-life.md#57-keep-your-vaccines-up-to-date) | 1 visit a year | Medium |
+| 58 | [Brush your teeth twice a day](habits/long-life.md#58-brush-your-teeth-twice-a-day) | 4 minutes | Medium |
+| 59 | [Breathe cleaner air](habits/long-life.md#59-breathe-cleaner-air) | 1 minute | Medium |
+| 60 | [Protect your skin from strong sun](habits/long-life.md#60-protect-your-skin-from-strong-sun) | 2 minutes | Early |
+
+<p align="center"><img src="assets/quit-smoking.svg" alt="Bar chart: years of life gained by stopping smoking" width="100%"></p>
+
+## Popular health claims, checked
+
+| Claim | Short answer |
+|---|---|
+| [You need 10,000 steps a day](guides/health-claims-checked.md#1-you-need-10000-steps-a-day) | No |
+| [Coffee is bad for you](guides/health-claims-checked.md#2-coffee-is-bad-for-you) | Mostly no |
+| [Fasting works better than eating less](guides/health-claims-checked.md#4-fasting-works-better-than-eating-less) | No |
+| [Melatonin is a strong sleeping pill](guides/health-claims-checked.md#11-melatonin-is-a-strong-sleeping-pill) | No |
+| [Magnesium fixes bad sleep](guides/health-claims-checked.md#12-magnesium-fixes-bad-sleep) | Not proven |
+| [Vitamin D pills prevent cancer and heart disease](guides/health-claims-checked.md#14-vitamin-d-pills-prevent-cancer-and-heart-disease) | No, for most people |
+| [A daily multivitamin helps you live longer](guides/health-claims-checked.md#16-a-daily-multivitamin-helps-you-live-longer) | No |
+| [NMN slows aging](guides/health-claims-checked.md#18-nmn-slows-aging) | Not proven |
+| [Cold showers boost your immune system](guides/health-claims-checked.md#22-cold-showers-boost-your-immune-system) | Not proven |
+| [A habit takes 21 days](guides/health-claims-checked.md#24-a-habit-takes-21-days) | No |
+
+[See all 25 claims with their studies](guides/health-claims-checked.md): keto, fish oil, aspirin, sauna, blue-light glasses and more.
 
 ## How sure are we?
 
@@ -120,16 +229,21 @@ Health advice online often sounds more certain than it is. So every habit has a 
 
 | Label | What it means | Habits |
 |---|---|---|
-| **Strong** | Many trials together, one very large trial, or advice from a major health body | 9 |
-| **Medium** | Large studies that followed people for years, smaller sets of trials, or expert groups | 15 |
-| **Early** | Small or short studies. Promising, but it may change | 6 |
+| **Strong** | Many trials together, one very large trial, or advice from a major health body | 14 |
+| **Medium** | Large studies that followed people for years, smaller sets of trials, or expert groups | 33 |
+| **Early** | One small trial, short studies or a single survey. Promising, but it may change | 13 |
 
-Studies that follow people can show that two things go together. They cannot fully prove that one causes the other. For example, people who walk more may also be healthier to begin with.
+We give a lower label when the authors themselves doubt the quality of the studies.
+
+<p align="center"><img src="assets/evidence-map.svg" alt="Map of all 60 habits by area and strength of evidence" width="100%"></p>
+
+**A link is not proof.** Studies that follow people can show that two things go together. They cannot fully prove that one causes the other. People who walk more, for example, may also be healthier to begin with. And you cannot add the numbers up: five habits with "20% lower risk" do not make you 100% safe.
 
 ## Keep going
 
 - **On your phone:** the [web page](https://ckgiri.github.io/HumanEngineOptimization/) picks a habit for you and remembers which ones you do. Your ticks stay on your own device.
 - **On paper:** print the [weekly tracker](print/weekly-tracker.pdf) and put it on the fridge.
+- **With a friend:** send them one habit and do it together for two weeks.
 - **Missed a day?** Start again tomorrow. One missed day changes nothing.
 
 ## Questions people ask
@@ -137,7 +251,14 @@ Studies that follow people can show that two things go together. They cannot ful
 <details>
 <summary><b>What does Human Engine Optimization mean?</b></summary>
 
-Here it means improving your sleep, food, movement, focus and long-term health with simple habits backed by evidence. Some marketing people use the same words for making websites better for visitors. This guide is about you, not your website.
+Here it means improving your sleep, food, movement, focus, calm and long-term health with simple habits backed by evidence. Some marketing people use the same words for making websites better for visitors. This guide is about you, not your website.
+
+</details>
+
+<details>
+<summary><b>What are the best habits for a longer life?</b></summary>
+
+Not smoking is the biggest one. After that come normal blood pressure, regular movement, good food, little alcohol, enough sleep and people you care about. See [long life](habits/long-life.md).
 
 </details>
 
@@ -149,16 +270,37 @@ If you smoke, start there. If not, choose the easiest one for you. A small habit
 </details>
 
 <details>
-<summary><b>Do I need to walk 10,000 steps a day?</b></summary>
+<summary><b>How can I sleep better tonight?</b></summary>
 
-No. In a [study of 47,471 adults](https://pubmed.ncbi.nlm.nih.gov/35247352/), the benefit levelled off at about 6,000 to 8,000 steps for people over 60, and 8,000 to 10,000 for younger adults. Going from very few steps to some steps helped a lot.
+Have no more coffee today, dim the lights 3 hours before bed, take a warm shower, write tomorrow's list and leave the phone outside the bedroom. Then get up at your normal time. More in [sleep](habits/sleep.md).
 
 </details>
 
 <details>
-<summary><b>Why are there no supplements, fasting plans or cold baths?</b></summary>
+<summary><b>Do I need to walk 10,000 steps a day?</b></summary>
 
-We chose habits that are cheap, safe for most people and simple to start. Supplements and long fasts can be risky with some illnesses and medicines, so that is a talk for you and your doctor.
+No. In a [2025 review](https://pubmed.ncbi.nlm.nih.gov/40713949/), 7,000 steps a day went together with a 47% lower risk of early death than 2,000 steps. Going from very few steps to some steps helps a lot.
+
+</details>
+
+<details>
+<summary><b>How long does it take to build a habit?</b></summary>
+
+Often about two months. In a [review of 20 studies](https://pubmed.ncbi.nlm.nih.gov/39685110/), people needed between 4 and 335 days. The 21 day rule is a myth.
+
+</details>
+
+<details>
+<summary><b>Is intermittent fasting good for me?</b></summary>
+
+In a [12-month trial](https://pubmed.ncbi.nlm.nih.gov/35443107/), eating in an 8-hour window worked about as well as simply eating less. If you like it and feel well, fine. Avoid it if you are pregnant, take diabetes medicine or have had an eating disorder, unless your doctor agrees.
+
+</details>
+
+<details>
+<summary><b>Should I take supplements?</b></summary>
+
+Most healthy people get little from them. See [25 health claims, checked](guides/health-claims-checked.md). Some people do need them, such as folic acid in pregnancy or vitamin B12 for vegans, so ask your doctor.
 
 </details>
 
@@ -170,9 +312,23 @@ It depends on the habit and on you. You may notice less late coffee within days.
 </details>
 
 <details>
+<summary><b>I am a programmer. Is there a short version?</b></summary>
+
+Yes: [health habits for programmers and desk workers](guides/for-programmers.md).
+
+</details>
+
+<details>
 <summary><b>Is this for children too?</b></summary>
 
 No. It is written for adults. Children need more sleep and more movement, and different food advice.
+
+</details>
+
+<details>
+<summary><b>Can I use or translate this guide?</b></summary>
+
+Yes. It is free under the MIT License. Please keep the safety notes, and tell us so we can link to your version.
 
 </details>
 
@@ -182,7 +338,11 @@ This guide is general information, not medical advice, and no doctor has reviewe
 
 ## How this was checked
 
-Checked on **31 December 2026**. Every habit links to a study or an official recommendation on PubMed. The numbers come from the published summary of each study. We did not run our own studies, and we did not read every full paper.
+Checked on **1 January 2027**. Every habit and every claim links to a study or an official recommendation on PubMed. The numbers come mainly from the published summary of each study. We did not run our own studies, and we did not read every full paper.
+
+## Thank you
+
+Two older guides gave us ideas for topics to check: [HowToLiveLonger](https://github.com/geekan/HowToLiveLonger) and [HumanSystemOptimization](https://github.com/zijie0/HumanSystemOptimization) (in Chinese). The text, pictures and labels here are our own, and we went back to the studies ourselves.
 
 ## More free guides
 

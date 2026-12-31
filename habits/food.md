@@ -1,12 +1,23 @@
 <p align="center"><img src="../assets/food.svg" alt="Food: The fuel" width="100%"></p>
 
-# Food: 7 simple habits
+# How to eat better without a diet: 10 simple habits
 
 You do not need a strict diet. Small swaps you can keep for years are worth more than a perfect month.
 
 **Pick one. Keep it for two weeks. Then add the next.**
 
-## 7. Eat more fiber
+- [Eat more fiber](#11-eat-more-fiber)
+- [Use less salt](#12-use-less-salt)
+- [Cook simple food more often](#13-cook-simple-food-more-often)
+- [Eat 5 portions of fruit and vegetables](#14-eat-5-portions-of-fruit-and-vegetables)
+- [Cook with olive oil, eat like the Mediterranean](#15-cook-with-olive-oil-eat-like-the-mediterranean)
+- [Eat a small handful of nuts](#16-eat-a-small-handful-of-nuts)
+- [Swap sweet drinks for water](#17-swap-sweet-drinks-for-water)
+- [Swap red and processed meat for beans or fish](#18-swap-red-and-processed-meat-for-beans-or-fish)
+- [Choose whole grains](#19-choose-whole-grains)
+- [Eat some fermented food](#20-eat-some-fermented-food)
+
+## 11. Eat more fiber
 
 **Do this:** Add one item a day: beans, lentils, oats, whole grain bread, fruit or vegetables. A good goal is 25 to 29 grams a day.
 
@@ -20,7 +31,7 @@ You do not need a strict diet. Small swaps you can keep for years are worth more
 
 > **Be careful:** Go slowly and drink enough water, or your stomach will complain. Ask a doctor first if you have a bowel disease.
 
-## 8. Use less salt
+## 12. Use less salt
 
 **Do this:** Taste before you add salt, and cook with herbs, lemon and spices. Ask your doctor whether a potassium salt is safe for you.
 
@@ -34,7 +45,7 @@ You do not need a strict diet. Small swaps you can keep for years are worth more
 
 > **Be careful:** Potassium salt can be dangerous with kidney disease or some blood pressure and heart medicines. Ask a doctor first.
 
-## 9. Cook simple food more often
+## 13. Cook simple food more often
 
 **Do this:** Swap one packaged meal or snack a day for something simple: eggs, yogurt, fruit, beans and rice.
 
@@ -48,7 +59,7 @@ You do not need a strict diet. Small swaps you can keep for years are worth more
 
 > **Be careful:** Frozen vegetables and canned beans are fine. If food rules make you anxious, skip this one.
 
-## 10. Eat 5 portions of fruit and vegetables
+## 14. Eat 5 portions of fruit and vegetables
 
 **Do this:** One portion is about one handful. Fill half your plate with vegetables at one meal and you are nearly there.
 
@@ -62,7 +73,7 @@ You do not need a strict diet. Small swaps you can keep for years are worth more
 
 > **Be careful:** With kidney disease or blood thinners, ask your doctor which ones suit you.
 
-## 11. Cook with olive oil, eat like the Mediterranean
+## 15. Cook with olive oil, eat like the Mediterranean
 
 **Do this:** More vegetables, beans, fish, nuts and olive oil. Less red meat, sweets and butter.
 
@@ -76,7 +87,7 @@ You do not need a strict diet. Small swaps you can keep for years are worth more
 
 > **Be careful:** Oil is rich in calories. Use it in place of other fats.
 
-## 12. Eat a small handful of nuts
+## 16. Eat a small handful of nuts
 
 **Do this:** About 28 grams a day, plain and without salt. Peanuts count too.
 
@@ -90,7 +101,7 @@ You do not need a strict diet. Small swaps you can keep for years are worth more
 
 > **Be careful:** Not for anyone with a nut allergy. Whole nuts can choke children under 5.
 
-## 13. Swap sweet drinks for water
+## 17. Swap sweet drinks for water
 
 **Do this:** Replace one soda, sweet tea or energy drink a day with water, sparkling water or plain tea.
 
@@ -104,8 +115,50 @@ You do not need a strict diet. Small swaps you can keep for years are worth more
 
 > **Be careful:** If you take insulin or have low blood sugar, keep something sweet with you.
 
+## 18. Swap red and processed meat for beans or fish
+
+**Do this:** Start with two meals a week. Try lentil curry, bean chili, tofu or fish. Keep bacon and sausages for rare days.
+
+**Why it helps:** You get protein with more fiber and less salt.
+
+**The proof:** 29,682 US adults: two extra portions a week of red or processed meat went together with a 3% higher risk of early death. In another review, more plant protein went together with lower risk. [Zhong, JAMA Internal Medicine, 2020](https://pubmed.ncbi.nlm.nih.gov/32011623/)
+
+| Evidence | Time | Cost |
+|---|---|---|
+| Medium | No extra time | Saves money |
+
+> **Be careful:** If you stop all animal food, you need vitamin B12. Ask a doctor about iron if you are pregnant or have heavy periods.
+
+## 19. Choose whole grains
+
+**Do this:** Pick oats, brown bread, brown rice or whole wheat roti. The first word on the label should be "whole".
+
+**Why it helps:** The outer part of the grain holds most of the fiber, vitamins and minerals.
+
+**The proof:** 45 studies: three portions a day, such as two slices of bread and a bowl of cereal, went together with a 17% lower risk of early death. [Aune, The BMJ, 2016](https://pubmed.ncbi.nlm.nih.gov/27301975/)
+
+| Evidence | Time | Cost |
+|---|---|---|
+| Medium | No extra time | Low |
+
+> **Be careful:** With celiac disease, choose grains without gluten, such as oats marked gluten-free or brown rice.
+
+## 20. Eat some fermented food
+
+**Do this:** Have plain yogurt, kefir, curd, kimchi or sauerkraut once a day. Look for "live cultures" and no added sugar.
+
+**Why it helps:** These foods bring living bacteria that can help your gut.
+
+**The proof:** A 17-week trial with 36 adults: fermented food gave more kinds of gut bacteria and lower signs of inflammation. [Wastyk, Cell, 2021](https://pubmed.ncbi.nlm.nih.gov/34256014/)
+
+| Evidence | Time | Cost |
+|---|---|---|
+| Early | No extra time | Low |
+
+> **Be careful:** Kimchi and sauerkraut can be salty. With a weak immune system, ask your doctor first.
+
 ---
 
-[What do Strong, Medium and Early mean?](../README.md#how-sure-are-we) · [Next: Movement](movement.md) · [Back to the start](../README.md)
+[What do Strong, Medium and Early mean?](../README.md#how-sure-are-we) · [Popular health claims, checked](../guides/health-claims-checked.md) · [Next: Movement](movement.md) · [Back to the start](../README.md)
 
 This page is general information. It does not replace your doctor.
