@@ -19,9 +19,9 @@
   <a href="print/weekly-tracker.pdf">Print the tracker</a>
 </p>
 
-<p align="center"><a href="https://ckgiri.github.io/HumanEngineOptimization/"><img src="assets/demo.gif" alt="The web page: press Pick one for me, get the habit Walk a little more than today, tick it, and the count goes from 11 to 12 of 60" width="720"></a></p>
+<p align="center"><a href="https://ckgiri.github.io/HumanEngineOptimization/"><img src="assets/demo.gif" alt="The web page: press Pick one for me, get the habit Walk a little more than today, tick it, and the HEO score goes from 18 to 20" width="720"></a></p>
 
-<p align="center">Press <b>Pick one for me</b> on the <a href="https://ckgiri.github.io/HumanEngineOptimization/">web page</a> and get one habit to start with. Free, no sign-up.</p>
+<p align="center">Press <b>Pick one for me</b> on the <a href="https://ckgiri.github.io/HumanEngineOptimization/">web page</a> to get one habit and see your <b>HEO score</b>. Free, no sign-up.</p>
 
 ## What is Human Engine Optimization?
 
@@ -246,7 +246,7 @@ We give a lower label when the authors themselves doubt the quality of the studi
 
 ## Keep going
 
-- **On your phone:** the [web page](https://ckgiri.github.io/HumanEngineOptimization/) picks a habit for you and remembers which ones you do. Your ticks stay on your own device.
+- **On your phone:** the [web page](https://ckgiri.github.io/HumanEngineOptimization/) gives you an HEO score from 0 to 100 and picks your next habit. Every habit counts the same, and the score is not a medical test. Your ticks stay on your own device.
 - **On paper:** print the [weekly tracker](print/weekly-tracker.pdf) and put it on the fridge.
 - **With a friend:** send them one habit and do it together for two weeks.
 - **Missed a day?** Start again tomorrow. One missed day changes nothing.
