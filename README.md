@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/banner.svg" alt="Human Engine Optimization: 60 simple health habits, each with a source" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Human Engine Optimization: simple health habits, each with a source" width="100%"></p>
 
 <h1 align="center">Human Engine Optimization (HEO)</h1>
 
-<p align="center"><b>60 simple health habits with real evidence, for better sleep, food, movement, focus, calm and a longer life.</b><br>Each one tells you what to do, why it helps, and how sure the science is.</p>
+<p align="center"><b>HEO (Human Engine Optimization) is SEO for your body and mind: simple health habits to sleep better, eat well, move more, focus and stay calm.</b><br>Each one tells you what to do, why it helps, and how sure the science is.</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://ckgiri.github.io/HumanEngineOptimization/"><b>Open the web page</b></a> ·
   <a href="#start-with-one-of-these-five">Start here</a> ·
-  <a href="#all-60-habits">All 60 habits</a> ·
+  <a href="#all-habits">All habits</a> ·
   <a href="guides/health-claims-checked.md">25 health claims, checked</a> ·
   <a href="guides/for-programmers.md">For programmers</a> ·
   <a href="print/weekly-tracker.pdf">Print the tracker</a>
@@ -37,7 +37,7 @@ We spend hours making websites better for search engines and AI. Most of us spen
 - [The six parts of your engine](#the-six-parts-of-your-engine)
 - [What a good day looks like](#what-a-good-day-looks-like)
 - [Your first 8 weeks](#your-first-8-weeks)
-- [All 60 habits](#all-60-habits)
+- [All habits](#all-habits)
 - [Popular health claims, checked](#popular-health-claims-checked)
 - [How sure are we?](#how-sure-are-we)
 - [Questions people ask](#questions-people-ask)
@@ -45,7 +45,7 @@ We spend hours making websites better for search engines and AI. Most of us spen
 
 ## Start with one of these five
 
-Do not try all 60. Pick **one**, keep it for two weeks, then come back.
+Do not try them all. Pick **one**, keep it for two weeks, then come back.
 
 | | Habit | Why this one |
 |---|---|---|
@@ -85,7 +85,7 @@ One new habit every two weeks is slow on purpose. After 8 weeks you have four ha
 
 If a week goes badly, repeat it. A review of 20 studies found that a new habit often takes [about two months](https://pubmed.ncbi.nlm.nih.gov/39685110/), and some people need much longer.
 
-## All 60 habits
+## All habits
 
 Every habit has its own short text with the steps, the study, the time, the cost and who should be careful.
 
@@ -240,7 +240,7 @@ Health advice online often sounds more certain than it is. So every habit has a 
 
 We give a lower label when the authors themselves doubt the quality of the studies.
 
-<p align="center"><img src="assets/evidence-map.svg" alt="Map of all 60 habits by area and strength of evidence" width="100%"></p>
+<p align="center"><img src="assets/evidence-map.svg" alt="Map of all habits by area and strength of evidence" width="100%"></p>
 
 **A link is not proof.** Studies that follow people can show that two things go together. They cannot fully prove that one causes the other. People who walk more, for example, may also be healthier to begin with. And you cannot add the numbers up: five habits with "20% lower risk" do not make you 100% safe.
 
@@ -361,29 +361,31 @@ Found a mistake or a better study? [Tell us](https://github.com/ckgiri/HumanEngi
 
 ## Top research references
 
-These 21 are our pick from the studies and official recommendations behind this guide. Each link opens the free summary on PubMed.
+These are the studies and official recommendations we would read first. Each study link opens a free summary on PubMed.
 
-1. Jha and others (2013). [21st-century hazards of smoking and benefits of cessation in the United States](https://pubmed.ncbi.nlm.nih.gov/23343063/). *The New England journal of medicine*. See [Stop smoking, at any age](habits/long-life.md#51-stop-smoking-at-any-age).
-2. Ettehad and others (2016). [Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/26724178/). *Lancet*. See [Know your blood pressure](habits/long-life.md#53-know-your-blood-pressure).
-3. Bull and others (2020). [World Health Organization 2020 guidelines on physical activity and sedentary behaviour](https://pubmed.ncbi.nlm.nih.gov/33239350/). *British journal of sports medicine*. See [Move for 150 minutes a week](habits/movement.md#22-move-for-150-minutes-a-week).
-4. Reynolds and others (2019). [Carbohydrate quality and human health: a series of systematic reviews and meta-analyses](https://pubmed.ncbi.nlm.nih.gov/30638909/). *Lancet*. See [Eat more fiber](habits/food.md#11-eat-more-fiber).
-5. Neal and others (2021). [Effect of Salt Substitution on Cardiovascular Events and Death](https://pubmed.ncbi.nlm.nih.gov/34459569/). *The New England journal of medicine*. See [Use less salt](habits/food.md#12-use-less-salt).
-6. Cholesterol Treatment Trialists' (CTT) Collaborators (2012). [The effects of lowering LDL cholesterol with statin therapy in people at low risk of vascular disease: meta-analysis of individual data from 27 randomised trials](https://pubmed.ncbi.nlm.nih.gov/22607822/). *Lancet*. See [Know your cholesterol](habits/long-life.md#56-know-your-cholesterol).
-7. Holt-Lunstad and others (2010). [Social relationships and mortality risk: a meta-analytic review](https://pubmed.ncbi.nlm.nih.gov/20668659/). *PLoS medicine*. See [Stay close to people](habits/calm.md#42-stay-close-to-people).
-8. Cuijpers and others (2023). [Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression: a comprehensive meta-analysis including 409 trials with 52,702 patients](https://pubmed.ncbi.nlm.nih.gov/36640411/). *World psychiatry*. See [Low for two weeks? Ask for help early](habits/calm.md#50-low-for-two-weeks-ask-for-help-early).
-9. Windred and others (2024). [Sleep regularity is a stronger predictor of mortality risk than sleep duration: A prospective cohort study](https://pubmed.ncbi.nlm.nih.gov/37738616/). *Sleep*. See [Get up at the same time every day](habits/sleep.md#1-get-up-at-the-same-time-every-day).
-10. Gardiner and others (2023). [The effect of caffeine on subsequent sleep: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/36870101/). *Sleep medicine reviews*. See [Stop coffee 9 hours before bed](habits/sleep.md#3-stop-coffee-9-hours-before-bed).
-11. Trauer and others (2015). [Cognitive Behavioral Therapy for Chronic Insomnia: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/26054060/). *Annals of internal medicine*. See [Bad sleep for months? Ask about CBT-I](habits/sleep.md#6-bad-sleep-for-months-ask-about-cbt-i).
-12. Consensus Conference Panel (2015). [Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society](https://pubmed.ncbi.nlm.nih.gov/25979105/). *Journal of clinical sleep medicine*. See [Give yourself 7 hours or more](habits/sleep.md#2-give-yourself-7-hours-or-more).
-13. Estruch and others (2018). [Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts](https://pubmed.ncbi.nlm.nih.gov/29897866/). *The New England journal of medicine*. See [Cook with olive oil, eat like the Mediterranean](habits/food.md#15-cook-with-olive-oil-eat-like-the-mediterranean).
-14. Wang and others (2021). [Fruit and Vegetable Intake and Mortality: Results From 2 Prospective Cohort Studies of US Men and Women and a Meta-Analysis of 26 Cohort Studies](https://pubmed.ncbi.nlm.nih.gov/33641343/). *Circulation*. See [Eat 5 portions of fruit and vegetables](habits/food.md#14-eat-5-portions-of-fruit-and-vegetables).
-15. Aune and others (2016). [Whole grain consumption and risk of cardiovascular disease, cancer, and all cause and cause specific mortality: systematic review and dose-response meta-analysis of prospective studies](https://pubmed.ncbi.nlm.nih.gov/27301975/). *BMJ*. See [Choose whole grains](habits/food.md#19-choose-whole-grains).
-16. Momma and others (2022). [Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies](https://pubmed.ncbi.nlm.nih.gov/35228201/). *British journal of sports medicine*. See [Train your muscles twice a week](habits/movement.md#23-train-your-muscles-twice-a-week).
-17. Sherrington and others (2019). [Exercise for preventing falls in older people living in the community](https://pubmed.ncbi.nlm.nih.gov/30703272/). *Cochrane Database of Systematic Reviews*. See [Practice your balance](habits/movement.md#26-practice-your-balance).
-18. Lang and others (2024). [Cardiorespiratory fitness is a strong and consistent predictor of morbidity and mortality among adults: an overview of meta-analyses representing over 20.9 million observations from 199 unique cohort studies](https://pubmed.ncbi.nlm.nih.gov/38599681/). *British journal of sports medicine*. See [Get properly out of breath once a week](habits/movement.md#30-get-properly-out-of-breath-once-a-week).
-19. Cepeda and others (2006). [Distributed practice in verbal recall tasks: A review and quantitative synthesis](https://pubmed.ncbi.nlm.nih.gov/16719566/). *Psychological bulletin*. See [Space out your learning](habits/focus.md#35-space-out-your-learning).
-20. Harkin and others (2016). [Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence](https://pubmed.ncbi.nlm.nih.gov/26479070/). *Psychological bulletin*. See [Track one goal where you can see it](habits/focus.md#38-track-one-goal-where-you-can-see-it).
-21. Ding and others (2025). [Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis](https://pubmed.ncbi.nlm.nih.gov/40713949/). *The Lancet Public health*. See [the 10,000 steps claim](guides/health-claims-checked.md#1-you-need-10000-steps-a-day).
+| Topic | Study | Published in | Habit |
+|---|---|---|---|
+| **Sleep** | [Regular sleep times and length of life](https://pubmed.ncbi.nlm.nih.gov/37738616/) | Sleep, 2024 | [Get up at the same time every day](habits/sleep.md#1-get-up-at-the-same-time-every-day) |
+|  | [How much sleep adults need](https://pubmed.ncbi.nlm.nih.gov/25979105/) | Journal of clinical sleep medicine, 2015 | [Give yourself 7 hours or more](habits/sleep.md#2-give-yourself-7-hours-or-more) |
+|  | [Caffeine and sleep, many studies combined](https://pubmed.ncbi.nlm.nih.gov/36870101/) | Sleep medicine reviews, 2023 | [Stop coffee 9 hours before bed](habits/sleep.md#3-stop-coffee-9-hours-before-bed) |
+|  | [CBT-I for long-term sleep problems](https://pubmed.ncbi.nlm.nih.gov/26054060/) | Annals of internal medicine, 2015 | [Bad sleep for months? Ask about CBT-I](habits/sleep.md#6-bad-sleep-for-months-ask-about-cbt-i) |
+| **Food** | [Fiber, whole grains and health](https://pubmed.ncbi.nlm.nih.gov/30638909/) | Lancet, 2019 | [Eat more fiber](habits/food.md#11-eat-more-fiber) |
+|  | [Salt substitute, stroke and heart disease](https://pubmed.ncbi.nlm.nih.gov/34459569/) | The New England journal of medicine, 2021 | [Use less salt](habits/food.md#12-use-less-salt) |
+|  | [Fruit, vegetables and length of life](https://pubmed.ncbi.nlm.nih.gov/33641343/) | Circulation, 2021 | [Eat 5 portions of fruit and vegetables](habits/food.md#14-eat-5-portions-of-fruit-and-vegetables) |
+|  | [Mediterranean diet and heart disease](https://pubmed.ncbi.nlm.nih.gov/29897866/) | The New England journal of medicine, 2018 | [Cook with olive oil, eat like the Mediterranean](habits/food.md#15-cook-with-olive-oil-eat-like-the-mediterranean) |
+|  | [Whole grains, heart disease and cancer](https://pubmed.ncbi.nlm.nih.gov/27301975/) | BMJ, 2016 | [Choose whole grains](habits/food.md#19-choose-whole-grains) |
+| **Movement** | [WHO advice on physical activity](https://pubmed.ncbi.nlm.nih.gov/33239350/) | British journal of sports medicine, 2020 | [Move for 150 minutes a week](habits/movement.md#22-move-for-150-minutes-a-week) |
+|  | [Muscle training and long-term illness](https://pubmed.ncbi.nlm.nih.gov/35228201/) | British journal of sports medicine, 2022 | [Train your muscles twice a week](habits/movement.md#23-train-your-muscles-twice-a-week) |
+|  | [Exercise to prevent falls in older people](https://pubmed.ncbi.nlm.nih.gov/30703272/) | Cochrane Database of Systematic Reviews, 2019 | [Practice your balance](habits/movement.md#26-practice-your-balance) |
+|  | [Fitness and length of life](https://pubmed.ncbi.nlm.nih.gov/38599681/) | British journal of sports medicine, 2024 | [Get properly out of breath once a week](habits/movement.md#30-get-properly-out-of-breath-once-a-week) |
+| **Focus** | [Spacing out study sessions](https://pubmed.ncbi.nlm.nih.gov/16719566/) | Psychological bulletin, 2006 | [Space out your learning](habits/focus.md#35-space-out-your-learning) |
+|  | [Tracking progress and reaching goals](https://pubmed.ncbi.nlm.nih.gov/26479070/) | Psychological bulletin, 2016 | [Track one goal where you can see it](habits/focus.md#38-track-one-goal-where-you-can-see-it) |
+| **Calm** | [Social ties and length of life](https://pubmed.ncbi.nlm.nih.gov/20668659/) | PLoS medicine, 2010 | [Stay close to people](habits/calm.md#42-stay-close-to-people) |
+|  | [Talking therapy (CBT) for depression](https://pubmed.ncbi.nlm.nih.gov/36640411/) | World psychiatry, 2023 | [Low for two weeks? Ask for help early](habits/calm.md#50-low-for-two-weeks-ask-for-help-early) |
+| **Long life** | [Smoking, and what quitting gives back](https://pubmed.ncbi.nlm.nih.gov/23343063/) | The New England journal of medicine, 2013 | [Stop smoking, at any age](habits/long-life.md#51-stop-smoking-at-any-age) |
+|  | [Lowering high blood pressure](https://pubmed.ncbi.nlm.nih.gov/26724178/) | Lancet, 2016 | [Know your blood pressure](habits/long-life.md#53-know-your-blood-pressure) |
+|  | [Lowering LDL cholesterol with statins](https://pubmed.ncbi.nlm.nih.gov/22607822/) | Lancet, 2012 | [Know your cholesterol](habits/long-life.md#56-know-your-cholesterol) |
+| **Claims** | [Daily steps and health](https://pubmed.ncbi.nlm.nih.gov/40713949/) | The Lancet Public health, 2025 | [Do you need 10,000 steps?](guides/health-claims-checked.md#1-you-need-10000-steps-a-day) |
 
 ### Trusted health websites
 
@@ -402,4 +404,4 @@ For any other health question, [MedlinePlus](https://medlineplus.gov/) explains 
 
 These organizations did not write, check or approve this guide.
 
-[See all 80 references, sorted by habit](references.md)
+[See all 80 references with full titles, sorted by habit](references.md)

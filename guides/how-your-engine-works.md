@@ -66,6 +66,6 @@ This page explains basic biology in simple words. The studies behind each habit 
 
 ---
 
-[All 60 habits](../README.md#all-60-habits) · [Back to the start](../README.md)
+[All habits](../README.md#all-habits) · [Back to the start](../README.md)
 
 This page is general information. It does not replace your doctor.
