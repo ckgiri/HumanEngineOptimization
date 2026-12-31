@@ -42,6 +42,7 @@ We spend hours making websites better for search engines and AI. Most of us spen
 - [How sure are we?](#how-sure-are-we)
 - [Questions people ask](#questions-people-ask)
 - [Top research references](#top-research-references)
+- [Please read this: safety](#please-read-this)
 
 ## Start with one of these five
 
@@ -337,28 +338,6 @@ Yes. It is free under the MIT License. Please keep the safety notes, and tell us
 
 </details>
 
-## Please read this
-
-This guide is general information, not medical advice, and no doctor has reviewed it. Talk to a doctor before big changes if you are pregnant, have an illness or take medicine. **Get emergency help now** for chest pain, trouble breathing, sudden weakness on one side, or thoughts of hurting yourself.
-
-## How this was checked
-
-Checked on **1 January 2027**. Every habit and every claim links to a study or an official recommendation on PubMed. The numbers come mainly from the published summary of each study. We did not run our own studies, and we did not read every full paper.
-
-## Thank you
-
-Two older guides gave us ideas for topics to check: [HowToLiveLonger](https://github.com/geekan/HowToLiveLonger) and [HumanSystemOptimization](https://github.com/zijie0/HumanSystemOptimization) (in Chinese). The text, pictures and labels here are our own, and we went back to the studies ourselves.
-
-## More free guides
-
-- [How to save AI tokens](https://github.com/ckgiri/how-to-save-ai-tokens): reach your AI limit later
-- [Scams explained](https://github.com/ckgiri/scams-explained): 100 scams in simple words
-- [AI for kids](https://github.com/ckgiri/AI-For-Kids): paper games and safety rules
-
-If one habit here helped you, a star helps other people find it.
-
-Found a mistake or a better study? [Tell us](https://github.com/ckgiri/HumanEngineOptimization/issues). [How to help](CONTRIBUTING.md). Free to use under the [MIT License](LICENSE).
-
 ## Top research references
 
 These are the studies and official recommendations we would read first. Each study link opens a free summary on PubMed.
@@ -405,3 +384,25 @@ For any other health question, [MedlinePlus](https://medlineplus.gov/) explains 
 These organizations did not write, check or approve this guide.
 
 [See all 80 references with full titles, sorted by habit](references.md)
+
+## Please read this
+
+This guide is general information, not medical advice, and no doctor has reviewed it. Talk to a doctor before big changes if you are pregnant, have an illness or take medicine. **Get emergency help now** for chest pain, trouble breathing, sudden weakness on one side, or thoughts of hurting yourself.
+
+## How this was checked
+
+Checked on **1 January 2027**. Every habit and every claim links to a study or an official recommendation on PubMed. The numbers come mainly from the published summary of each study. We did not run our own studies, and we did not read every full paper.
+
+## Thank you
+
+Two older guides gave us ideas for topics to check: [HowToLiveLonger](https://github.com/geekan/HowToLiveLonger) and [HumanSystemOptimization](https://github.com/zijie0/HumanSystemOptimization) (in Chinese). The text, pictures and labels here are our own, and we went back to the studies ourselves.
+
+## More free guides
+
+- [How to save AI tokens](https://github.com/ckgiri/how-to-save-ai-tokens): reach your AI limit later
+- [Scams explained](https://github.com/ckgiri/scams-explained): 100 scams in simple words
+- [AI for kids](https://github.com/ckgiri/AI-For-Kids): paper games and safety rules
+
+If one habit here helped you, a star helps other people find it.
+
+Found a mistake or a better study? [Tell us](https://github.com/ckgiri/HumanEngineOptimization/issues). [How to help](CONTRIBUTING.md). Free to use under the [MIT License](LICENSE).
