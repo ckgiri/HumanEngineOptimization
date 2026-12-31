@@ -1,0 +1,108 @@
+# All research references
+
+Every study and official recommendation used in this guide, in one place. Each link opens the PubMed page, where you can read the summary for free.
+
+## Sleep
+
+- **1. Get up at the same time every day:** Windred and others (2024). [Sleep regularity is a stronger predictor of mortality risk than sleep duration: A prospective cohort study](https://pubmed.ncbi.nlm.nih.gov/37738616/). *Sleep*.
+- **2. Give yourself 7 hours or more:** Consensus Conference Panel (2015). [Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society](https://pubmed.ncbi.nlm.nih.gov/25979105/). *Journal of clinical sleep medicine*.
+- **3. Stop coffee 9 hours before bed:** Gardiner and others (2023). [The effect of caffeine on subsequent sleep: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/36870101/). *Sleep medicine reviews*.
+- **4. Bright days, dim evenings:** Brown and others (2022). [Recommendations for daytime, evening, and nighttime indoor light exposure to best support physiology, sleep, and wakefulness in healthy adults](https://pubmed.ncbi.nlm.nih.gov/35298459/). *PLoS biology*.
+- **5. Take a warm shower 1 to 2 hours before bed:** Haghayegh and others (2019). [Before-bedtime passive body heating by warm shower or bath to improve sleep: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/31102877/). *Sleep medicine reviews*.
+- **6. Bad sleep for months? Ask about CBT-I:** Trauer and others (2015). [Cognitive Behavioral Therapy for Chronic Insomnia: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/26054060/). *Annals of internal medicine*.
+- **7. Nap early and keep it short:** Dutheil and others (2021). [Effects of a Short Daytime Nap on the Cognitive Performance: A Systematic Review and Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/34639511/). *International journal of environmental research and public health*.
+- **8. Read paper in place of a bright screen in bed:** Chang and others (2015). [Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness](https://pubmed.ncbi.nlm.nih.gov/25535358/). *Proceedings of the National Academy of Sciences of the United States of America*.
+- **9. Skip the drink before bed:** Gardiner and others (2025). [The effect of alcohol on subsequent sleep in healthy adults: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/39631226/). *Sleep medicine reviews*.
+- **10. Get loud snoring checked:** Ge and others (2013). [Is obstructive sleep apnea associated with cardiovascular and all-cause mortality?](https://pubmed.ncbi.nlm.nih.gov/23936014/). *PloS one*.
+
+## Food
+
+- **11. Eat more fiber:** Reynolds and others (2019). [Carbohydrate quality and human health: a series of systematic reviews and meta-analyses](https://pubmed.ncbi.nlm.nih.gov/30638909/). *Lancet*.
+- **12. Use less salt:** Neal and others (2021). [Effect of Salt Substitution on Cardiovascular Events and Death](https://pubmed.ncbi.nlm.nih.gov/34459569/). *The New England journal of medicine*.
+- **13. Cook simple food more often:** Hall and others (2019). [Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake](https://pubmed.ncbi.nlm.nih.gov/31105044/). *Cell metabolism*.
+- **14. Eat 5 portions of fruit and vegetables:** Wang and others (2021). [Fruit and Vegetable Intake and Mortality: Results From 2 Prospective Cohort Studies of US Men and Women and a Meta-Analysis of 26 Cohort Studies](https://pubmed.ncbi.nlm.nih.gov/33641343/). *Circulation*.
+- **15. Cook with olive oil, eat like the Mediterranean:** Estruch and others (2018). [Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts](https://pubmed.ncbi.nlm.nih.gov/29897866/). *The New England journal of medicine*.
+- **16. Eat a small handful of nuts:** Aune and others (2016). [Nut consumption and risk of cardiovascular disease, total cancer, all-cause and cause-specific mortality: a systematic review and dose-response meta-analysis of prospective studies](https://pubmed.ncbi.nlm.nih.gov/27916000/). *BMC medicine*.
+- **17. Swap sweet drinks for water:** Malik and others (2019). [Long-Term Consumption of Sugar-Sweetened and Artificially Sweetened Beverages and Risk of Mortality in US Adults](https://pubmed.ncbi.nlm.nih.gov/30882235/). *Circulation*.
+- **18. Swap red and processed meat for beans or fish:** Zhong and others (2020). [Associations of Processed Meat, Unprocessed Red Meat, Poultry, or Fish Intake With Incident Cardiovascular Disease and All-Cause Mortality](https://pubmed.ncbi.nlm.nih.gov/32011623/). *JAMA internal medicine*.
+- **19. Choose whole grains:** Aune and others (2016). [Whole grain consumption and risk of cardiovascular disease, cancer, and all cause and cause specific mortality: systematic review and dose-response meta-analysis of prospective studies](https://pubmed.ncbi.nlm.nih.gov/27301975/). *BMJ*.
+- **20. Eat some fermented food:** Wastyk and others (2021). [Gut-microbiota-targeted diets modulate human immune status](https://pubmed.ncbi.nlm.nih.gov/34256014/). *Cell*.
+
+## Movement
+
+- **21. Walk a little more than today:** Paluch and others (2022). [Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts](https://pubmed.ncbi.nlm.nih.gov/35247352/). *The Lancet Public health*.
+- **22. Move for 150 minutes a week:** Bull and others (2020). [World Health Organization 2020 guidelines on physical activity and sedentary behaviour](https://pubmed.ncbi.nlm.nih.gov/33239350/). *British journal of sports medicine*.
+- **23. Train your muscles twice a week:** Momma and others (2022). [Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies](https://pubmed.ncbi.nlm.nih.gov/35228201/). *British journal of sports medicine*.
+- **24. Hurry for one minute, three times a day:** Stamatakis and others (2022). [Association of wearable device-measured vigorous intermittent lifestyle physical activity with mortality](https://pubmed.ncbi.nlm.nih.gov/36482104/). *Nature medicine*.
+- **25. Sit all day? Move more after work:** Ekelund and others (2016). [Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality? A harmonised meta-analysis of data from more than 1 million men and women](https://pubmed.ncbi.nlm.nih.gov/27475271/). *Lancet*.
+- **26. Practice your balance:** Sherrington and others (2019). [Exercise for preventing falls in older people living in the community](https://pubmed.ncbi.nlm.nih.gov/30703272/). *Cochrane Database of Systematic Reviews*.
+- **27. Break up long sitting with short walks:** Buffey and others (2022). [The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/35147898/). *Sports medicine*.
+- **28. Play a sport you enjoy:** Oja and others (2017). [Associations of specific types of sports and exercise with all-cause and cardiovascular-disease mortality: a cohort study of 80 306 British adults](https://pubmed.ncbi.nlm.nih.gov/27895075/). *British journal of sports medicine*.
+- **29. Walk or cycle part of your trip:** Celis-Morales and others (2017). [Association between active commuting and incident cardiovascular disease, cancer, and mortality: prospective cohort study](https://pubmed.ncbi.nlm.nih.gov/28424154/). *BMJ*.
+- **30. Get properly out of breath once a week:** Lang and others (2024). [Cardiorespiratory fitness is a strong and consistent predictor of morbidity and mortality among adults: an overview of meta-analyses representing over 20.9 million observations from 199 unique cohort studies](https://pubmed.ncbi.nlm.nih.gov/38599681/). *British journal of sports medicine*.
+
+## Focus
+
+- **31. Turn off notifications:** Stothart and others (2015). [The attentional cost of receiving a cell phone notification](https://pubmed.ncbi.nlm.nih.gov/26121498/). *Journal of experimental psychology Human perception and performance*.
+- **32. Do one thing at a time:** Rubinstein and others (2001). [Executive control of cognitive processes in task switching](https://pubmed.ncbi.nlm.nih.gov/11518143/). *Journal of experimental psychology Human perception and performance*.
+- **33. Take short breaks:** Albulescu and others (2022). ["Give me a break!" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance](https://pubmed.ncbi.nlm.nih.gov/36044424/). *PloS one*.
+- **34. Learn by testing yourself:** Roediger and others (2006). [Test-enhanced learning: taking memory tests improves long-term retention](https://pubmed.ncbi.nlm.nih.gov/16507066/). *Psychological science*.
+- **35. Space out your learning:** Cepeda and others (2006). [Distributed practice in verbal recall tasks: A review and quantitative synthesis](https://pubmed.ncbi.nlm.nih.gov/16719566/). *Psychological bulletin*.
+- **36. Turn off mobile internet for a while:** Castelo and others (2025). [Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being](https://pubmed.ncbi.nlm.nih.gov/39967678/). *PNAS nexus*.
+- **37. Write tomorrow's list before bed:** Scullin and others (2018). [The effects of bedtime writing on difficulty falling asleep: A polysomnographic study comparing to-do lists and completed activity lists](https://pubmed.ncbi.nlm.nih.gov/29058942/). *Journal of experimental psychology General*.
+- **38. Track one goal where you can see it:** Harkin and others (2016). [Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence](https://pubmed.ncbi.nlm.nih.gov/26479070/). *Psychological bulletin*.
+- **39. Move before you study:** Chang and others (2012). [The effects of acute exercise on cognitive performance: a meta-analysis](https://pubmed.ncbi.nlm.nih.gov/22480735/). *Brain research*.
+- **40. Tie a new habit to an old one:** Singh and others (2024). [Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants](https://pubmed.ncbi.nlm.nih.gov/39685110/). *Healthcare*.
+
+## Calm
+
+- **41. Spend 2 hours a week in nature:** White and others (2019). [Spending at least 120 minutes a week in nature is associated with good health and wellbeing](https://pubmed.ncbi.nlm.nih.gov/31197192/). *Scientific reports*.
+- **42. Stay close to people:** Holt-Lunstad and others (2010). [Social relationships and mortality risk: a meta-analytic review](https://pubmed.ncbi.nlm.nih.gov/20668659/). *PLoS medicine*.
+- **43. Breathe out slowly for 5 minutes:** Balban and others (2023). [Brief structured respiration practices enhance mood and reduce physiological arousal](https://pubmed.ncbi.nlm.nih.gov/36630953/). *Cell reports Medicine*.
+- **44. Try 10 minutes of meditation:** Goyal and others (2014). [Meditation programs for psychological stress and well-being: a systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/24395196/). *JAMA internal medicine*.
+- **45. Move when your mood is low:** Noetel and others (2024). [Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials](https://pubmed.ncbi.nlm.nih.gov/38355154/). *BMJ*.
+- **46. Take a week off social media:** Lambert and others (2022). [Taking a One-Week Break from Social Media Improves Well-Being, Depression, and Anxiety: A Randomized Controlled Trial](https://pubmed.ncbi.nlm.nih.gov/35512731/). *Cyberpsychology, behavior and social networking*.
+- **47. Write down three good things:** Diniz and others (2023). [The effects of gratitude interventions: a systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/37585888/). *Einstein*.
+- **48. Keep a hobby:** Mak and others (2023). [Hobby engagement and mental wellbeing among people aged 65 years and older in 16 countries](https://pubmed.ncbi.nlm.nih.gov/37696932/). *Nature medicine*.
+- **49. Keep work under 55 hours a week:** Pega and others (2021). [Global, regional, and national burdens of ischemic heart disease and stroke attributable to exposure to long working hours for 194 countries, 2000-2016: A systematic analysis from the WHO/ILO Joint Estimates of the Work-related Burden of Disease and Injury](https://pubmed.ncbi.nlm.nih.gov/34011457/). *Environment international*.
+- **50. Low for two weeks? Ask for help early:** Cuijpers and others (2023). [Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression: a comprehensive meta-analysis including 409 trials with 52,702 patients](https://pubmed.ncbi.nlm.nih.gov/36640411/). *World psychiatry*.
+
+## Long life
+
+- **51. Stop smoking, at any age:** Jha and others (2013). [21st-century hazards of smoking and benefits of cessation in the United States](https://pubmed.ncbi.nlm.nih.gov/23343063/). *The New England journal of medicine*.
+- **52. Drink less alcohol:** Wood and others (2018). [Risk thresholds for alcohol consumption: combined analysis of individual-participant data for 599 912 current drinkers in 83 prospective studies](https://pubmed.ncbi.nlm.nih.gov/29676281/). *Lancet*.
+- **53. Know your blood pressure:** Ettehad and others (2016). [Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/26724178/). *Lancet*.
+- **54. Go to your health checks:** US Preventive Services Task Force (2021). [Screening for Colorectal Cancer: US Preventive Services Task Force Recommendation Statement](https://pubmed.ncbi.nlm.nih.gov/34003218/). *JAMA*.
+- **55. Measure your waist:** Jayedi and others (2020). [Central fatness and risk of all cause mortality: systematic review and dose-response meta-analysis of 72 prospective cohort studies](https://pubmed.ncbi.nlm.nih.gov/32967840/). *BMJ*.
+- **56. Know your cholesterol:** Cholesterol Treatment Trialists' (CTT) Collaborators (2012). [The effects of lowering LDL cholesterol with statin therapy in people at low risk of vascular disease: meta-analysis of individual data from 27 randomised trials](https://pubmed.ncbi.nlm.nih.gov/22607822/). *Lancet*.
+- **57. Keep your vaccines up to date:** Behrouzi and others (2022). [Association of Influenza Vaccination With Cardiovascular Risk: A Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/35486404/). *JAMA network open*.
+- **58. Brush your teeth twice a day:** de Oliveira and others (2010). [Toothbrushing, inflammation, and risk of cardiovascular disease: results from Scottish Health Survey](https://pubmed.ncbi.nlm.nih.gov/20508025/). *BMJ*.
+- **59. Breathe cleaner air:** Di and others (2017). [Air Pollution and Mortality in the Medicare Population](https://pubmed.ncbi.nlm.nih.gov/28657878/). *The New England journal of medicine*.
+- **60. Protect your skin from strong sun:** Green and others (2011). [Reduced melanoma after regular sunscreen use: randomized trial follow-up](https://pubmed.ncbi.nlm.nih.gov/21135266/). *Journal of clinical oncology*.
+
+## Popular health claims
+
+- **You need 10,000 steps a day:** Ding and others (2025). [Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis](https://pubmed.ncbi.nlm.nih.gov/40713949/). *The Lancet Public health*.
+- **Coffee is bad for you:** Kim and others (2019). [Coffee consumption and all-cause and cause-specific mortality: a meta-analysis by potential modifiers](https://pubmed.ncbi.nlm.nih.gov/31055709/). *European journal of epidemiology*.
+- **Eggs are bad for your heart:** Drouin-Chartier and others (2020). [Egg consumption and risk of cardiovascular disease: three large prospective US cohort studies, systematic review, and updated meta-analysis](https://pubmed.ncbi.nlm.nih.gov/32132002/). *BMJ*.
+- **Fasting works better than eating less:** Liu and others (2022). [Calorie Restriction with or without Time-Restricted Eating in Weight Loss](https://pubmed.ncbi.nlm.nih.gov/35443107/). *The New England journal of medicine*.
+- **Keto is better than Mediterranean food:** Gardner and others (2022). [Effect of a ketogenic diet versus Mediterranean diet on glycated hemoglobin in individuals with prediabetes and type 2 diabetes mellitus: The interventional Keto-Med randomized crossover trial](https://pubmed.ncbi.nlm.nih.gov/35641199/). *The American journal of clinical nutrition*.
+- **Spicy food makes you live longer:** Bonaccio and others (2019). [Chili Pepper Consumption and Mortality in Italian Adults](https://pubmed.ncbi.nlm.nih.gov/31856971/). *Journal of the American College of Cardiology*.
+- **Exercise in the evening ruins sleep:** Stutz and others (2019). [Effects of Evening Exercise on Sleep in Healthy Participants: A Systematic Review and Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/30374942/). *Sports medicine*.
+- **Melatonin is a strong sleeping pill:** Ferracioli-Oda and others (2013). [Meta-analysis: melatonin for the treatment of primary sleep disorders](https://pubmed.ncbi.nlm.nih.gov/23691095/). *PloS one*.
+- **Magnesium fixes bad sleep:** Mah and others (2021). [Oral magnesium supplementation for insomnia in older adults: a Systematic Review & Meta-Analysis](https://pubmed.ncbi.nlm.nih.gov/33865376/). *BMC complementary medicine and therapies*.
+- **Blue-light glasses protect your eyes and sleep:** Singh and others (2023). [Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults](https://pubmed.ncbi.nlm.nih.gov/37593770/). *Cochrane Database of Systematic Reviews*.
+- **Vitamin D pills prevent cancer and heart disease:** Manson and others (2019). [Vitamin D Supplements and Prevention of Cancer and Cardiovascular Disease](https://pubmed.ncbi.nlm.nih.gov/30415629/). *The New England journal of medicine*.
+- **Fish oil pills protect everyone:** Manson and others (2019). [Marine n-3 Fatty Acids and Prevention of Cardiovascular Disease and Cancer](https://pubmed.ncbi.nlm.nih.gov/30415637/). *The New England journal of medicine*.
+- **A daily multivitamin helps you live longer:** Loftfield and others (2024). [Multivitamin Use and Mortality Risk in 3 Prospective US Cohorts](https://pubmed.ncbi.nlm.nih.gov/38922615/). *JAMA network open*.
+- **Everyone should take aspirin every day:** McNeil and others (2018). [Effect of Aspirin on All-Cause Mortality in the Healthy Elderly](https://pubmed.ncbi.nlm.nih.gov/30221595/). *The New England journal of medicine*.
+- **NMN slows aging:** Zhang and others (2025). [Efficacy of oral nicotinamide mononucleotide supplementation on glucose and lipid metabolism for adults: a systematic review with meta-analysis on randomized controlled trials](https://pubmed.ncbi.nlm.nih.gov/39116016/). *Critical reviews in food science and nutrition*.
+- **Resveratrol from red wine makes you live longer:** Semba and others (2014). [Resveratrol levels and all-cause mortality in older community-dwelling adults](https://pubmed.ncbi.nlm.nih.gov/24819981/). *JAMA internal medicine*.
+- **Healthy people should take metformin to live longer:** Lee and others (2021). [Effect of Metformin and Lifestyle Interventions on Mortality in the Diabetes Prevention Program and Diabetes Prevention Program Outcomes Study](https://pubmed.ncbi.nlm.nih.gov/34697033/). *Diabetes care*.
+- **Glucosamine makes you live longer:** King and others (2020). [Glucosamine/Chondroitin and Mortality in a US NHANES Cohort](https://pubmed.ncbi.nlm.nih.gov/33219063/). *Journal of the American Board of Family Medicine*.
+- **Cold showers boost your immune system:** Cain and others (2025). [Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/39879231/). *PloS one*.
+- **Sauna is good for the heart:** Laukkanen and others (2015). [Association between sauna bathing and fatal cardiovascular and all-cause mortality events](https://pubmed.ncbi.nlm.nih.gov/25705824/). *JAMA internal medicine*.
+
+---
+
+Found a newer or better study? [Tell us](https://github.com/ckgiri/HumanEngineOptimization/issues). [Back to the start](README.md)

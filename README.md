@@ -37,6 +37,7 @@ We spend hours making websites better for search engines and AI. Most of us spen
 - [Popular health claims, checked](#popular-health-claims-checked)
 - [How sure are we?](#how-sure-are-we)
 - [Questions people ask](#questions-people-ask)
+- [Top research references](#top-research-references)
 
 ## Start with one of these five
 
@@ -353,3 +354,31 @@ Two older guides gave us ideas for topics to check: [HowToLiveLonger](https://gi
 If one habit here helped you, a star helps other people find it.
 
 Found a mistake or a better study? [Tell us](https://github.com/ckgiri/HumanEngineOptimization/issues). [How to help](CONTRIBUTING.md). Free to use under the [MIT License](LICENSE).
+
+## Top research references
+
+These 21 are our pick from the studies and official recommendations behind this guide. Each link opens the free summary on PubMed.
+
+1. Jha and others (2013). [21st-century hazards of smoking and benefits of cessation in the United States](https://pubmed.ncbi.nlm.nih.gov/23343063/). *The New England journal of medicine*. See [Stop smoking, at any age](habits/long-life.md#51-stop-smoking-at-any-age).
+2. Ettehad and others (2016). [Blood pressure lowering for prevention of cardiovascular disease and death: a systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/26724178/). *Lancet*. See [Know your blood pressure](habits/long-life.md#53-know-your-blood-pressure).
+3. Bull and others (2020). [World Health Organization 2020 guidelines on physical activity and sedentary behaviour](https://pubmed.ncbi.nlm.nih.gov/33239350/). *British journal of sports medicine*. See [Move for 150 minutes a week](habits/movement.md#22-move-for-150-minutes-a-week).
+4. Reynolds and others (2019). [Carbohydrate quality and human health: a series of systematic reviews and meta-analyses](https://pubmed.ncbi.nlm.nih.gov/30638909/). *Lancet*. See [Eat more fiber](habits/food.md#11-eat-more-fiber).
+5. Neal and others (2021). [Effect of Salt Substitution on Cardiovascular Events and Death](https://pubmed.ncbi.nlm.nih.gov/34459569/). *The New England journal of medicine*. See [Use less salt](habits/food.md#12-use-less-salt).
+6. Cholesterol Treatment Trialists' (CTT) Collaborators (2012). [The effects of lowering LDL cholesterol with statin therapy in people at low risk of vascular disease: meta-analysis of individual data from 27 randomised trials](https://pubmed.ncbi.nlm.nih.gov/22607822/). *Lancet*. See [Know your cholesterol](habits/long-life.md#56-know-your-cholesterol).
+7. Holt-Lunstad and others (2010). [Social relationships and mortality risk: a meta-analytic review](https://pubmed.ncbi.nlm.nih.gov/20668659/). *PLoS medicine*. See [Stay close to people](habits/calm.md#42-stay-close-to-people).
+8. Cuijpers and others (2023). [Cognitive behavior therapy vs. control conditions, other psychotherapies, pharmacotherapies and combined treatment for depression: a comprehensive meta-analysis including 409 trials with 52,702 patients](https://pubmed.ncbi.nlm.nih.gov/36640411/). *World psychiatry*. See [Low for two weeks? Ask for help early](habits/calm.md#50-low-for-two-weeks-ask-for-help-early).
+9. Windred and others (2024). [Sleep regularity is a stronger predictor of mortality risk than sleep duration: A prospective cohort study](https://pubmed.ncbi.nlm.nih.gov/37738616/). *Sleep*. See [Get up at the same time every day](habits/sleep.md#1-get-up-at-the-same-time-every-day).
+10. Gardiner and others (2023). [The effect of caffeine on subsequent sleep: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/36870101/). *Sleep medicine reviews*. See [Stop coffee 9 hours before bed](habits/sleep.md#3-stop-coffee-9-hours-before-bed).
+11. Trauer and others (2015). [Cognitive Behavioral Therapy for Chronic Insomnia: A Systematic Review and Meta-analysis](https://pubmed.ncbi.nlm.nih.gov/26054060/). *Annals of internal medicine*. See [Bad sleep for months? Ask about CBT-I](habits/sleep.md#6-bad-sleep-for-months-ask-about-cbt-i).
+12. Consensus Conference Panel (2015). [Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society](https://pubmed.ncbi.nlm.nih.gov/25979105/). *Journal of clinical sleep medicine*. See [Give yourself 7 hours or more](habits/sleep.md#2-give-yourself-7-hours-or-more).
+13. Estruch and others (2018). [Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts](https://pubmed.ncbi.nlm.nih.gov/29897866/). *The New England journal of medicine*. See [Cook with olive oil, eat like the Mediterranean](habits/food.md#15-cook-with-olive-oil-eat-like-the-mediterranean).
+14. Wang and others (2021). [Fruit and Vegetable Intake and Mortality: Results From 2 Prospective Cohort Studies of US Men and Women and a Meta-Analysis of 26 Cohort Studies](https://pubmed.ncbi.nlm.nih.gov/33641343/). *Circulation*. See [Eat 5 portions of fruit and vegetables](habits/food.md#14-eat-5-portions-of-fruit-and-vegetables).
+15. Aune and others (2016). [Whole grain consumption and risk of cardiovascular disease, cancer, and all cause and cause specific mortality: systematic review and dose-response meta-analysis of prospective studies](https://pubmed.ncbi.nlm.nih.gov/27301975/). *BMJ*. See [Choose whole grains](habits/food.md#19-choose-whole-grains).
+16. Momma and others (2022). [Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies](https://pubmed.ncbi.nlm.nih.gov/35228201/). *British journal of sports medicine*. See [Train your muscles twice a week](habits/movement.md#23-train-your-muscles-twice-a-week).
+17. Sherrington and others (2019). [Exercise for preventing falls in older people living in the community](https://pubmed.ncbi.nlm.nih.gov/30703272/). *Cochrane Database of Systematic Reviews*. See [Practice your balance](habits/movement.md#26-practice-your-balance).
+18. Lang and others (2024). [Cardiorespiratory fitness is a strong and consistent predictor of morbidity and mortality among adults: an overview of meta-analyses representing over 20.9 million observations from 199 unique cohort studies](https://pubmed.ncbi.nlm.nih.gov/38599681/). *British journal of sports medicine*. See [Get properly out of breath once a week](habits/movement.md#30-get-properly-out-of-breath-once-a-week).
+19. Cepeda and others (2006). [Distributed practice in verbal recall tasks: A review and quantitative synthesis](https://pubmed.ncbi.nlm.nih.gov/16719566/). *Psychological bulletin*. See [Space out your learning](habits/focus.md#35-space-out-your-learning).
+20. Harkin and others (2016). [Does monitoring goal progress promote goal attainment? A meta-analysis of the experimental evidence](https://pubmed.ncbi.nlm.nih.gov/26479070/). *Psychological bulletin*. See [Track one goal where you can see it](habits/focus.md#38-track-one-goal-where-you-can-see-it).
+21. Ding and others (2025). [Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis](https://pubmed.ncbi.nlm.nih.gov/40713949/). *The Lancet Public health*. See [the 10,000 steps claim](guides/health-claims-checked.md#1-you-need-10000-steps-a-day).
+
+[See all 80 references, sorted by habit](references.md)
