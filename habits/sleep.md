@@ -159,6 +159,14 @@ Sleep is when your body repairs itself and your brain sorts the day. Start here 
 
 > **Be careful:** Do not drive when you feel sleepy.
 
+## Read more from trusted sources
+
+- [About sleep](https://www.cdc.gov/sleep/about/index.html) (CDC)
+- [Insomnia](https://www.nhs.uk/conditions/insomnia/) (NHS)
+- [Sleep apnea](https://www.nhlbi.nih.gov/health/sleep-apnea) (NIH)
+- [What too little sleep does](https://www.nhlbi.nih.gov/health/sleep-deprivation) (NIH)
+- [Healthy sleep](https://medlineplus.gov/healthysleep.html) (MedlinePlus)
+
 ---
 
 [What do Strong, Medium and Early mean?](../README.md#how-sure-are-we) · [Popular health claims, checked](../guides/health-claims-checked.md) · [Next: Food](food.md) · [Back to the start](../README.md)

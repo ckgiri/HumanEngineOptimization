@@ -161,6 +161,10 @@ Focus is mostly about removing things that pull you away. These habits help you 
 
 > **Be careful:** Slow progress is normal. One missed day does not break a habit.
 
+## Read more from trusted sources
+
+- [How to study smarter](https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/) (University of North Carolina)
+
 ---
 
 [What do Strong, Medium and Early mean?](../README.md#how-sure-are-we) · [Popular health claims, checked](../guides/health-claims-checked.md) · [Next: Calm](calm.md) · [Back to the start](../README.md)

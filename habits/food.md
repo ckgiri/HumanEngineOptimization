@@ -157,6 +157,14 @@ You do not need a strict diet. Small swaps you can keep for years are worth more
 
 > **Be careful:** Kimchi and sauerkraut can be salty. With a weak immune system, ask your doctor first.
 
+## Read more from trusted sources
+
+- [Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) (WHO)
+- [Eating less salt](https://www.who.int/news-room/fact-sheets/detail/sodium-reduction) (WHO)
+- [Healthy Eating Plate](https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/) (Harvard)
+- [The Eatwell Guide](https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/) (NHS)
+- [How to get more fiber](https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/) (NHS)
+
 ---
 
 [What do Strong, Medium and Early mean?](../README.md#how-sure-are-we) · [Popular health claims, checked](../guides/health-claims-checked.md) · [Next: Movement](movement.md) · [Back to the start](../README.md)

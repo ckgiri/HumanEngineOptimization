@@ -157,6 +157,13 @@ An engine that never cools down breaks early. These habits help with stress, low
 
 > **Be careful:** If you think about hurting yourself, call your local emergency number or a crisis line now.
 
+## Read more from trusted sources
+
+- [Caring for your mental health](https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health) (NIH)
+- [Depression](https://www.who.int/news-room/fact-sheets/detail/depression) (WHO)
+- [Breathing exercises for stress](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/) (NHS)
+- [5 steps to mental wellbeing](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/) (NHS)
+
 ---
 
 [What do Strong, Medium and Early mean?](../README.md#how-sure-are-we) · [Popular health claims, checked](../guides/health-claims-checked.md) · [Next: Long life](long-life.md) · [Back to the start](../README.md)

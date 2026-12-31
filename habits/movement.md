@@ -159,6 +159,14 @@ You do not need a gym. Walking, stairs and a few strength exercises at home cove
 
 > **Be careful:** Build up with easy walking for some weeks first. Ask a doctor if you have heart disease or chest pain.
 
+## Read more from trusted sources
+
+- [Physical activity](https://www.who.int/news-room/fact-sheets/detail/physical-activity) (WHO)
+- [How much movement adults need](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) (CDC)
+- [Exercise for ages 19 to 64](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/) (NHS)
+- [Preventing falls](https://www.cdc.gov/falls/prevention/index.html) (CDC)
+- [Falls and broken bones in older adults](https://www.nia.nih.gov/health/falls-and-falls-prevention/falls-and-fractures-older-adults-causes-and-prevention) (NIH)
+
 ---
 
 [What do Strong, Medium and Early mean?](../README.md#how-sure-are-we) · [Popular health claims, checked](../guides/health-claims-checked.md) · [Next: Focus](focus.md) · [Back to the start](../README.md)

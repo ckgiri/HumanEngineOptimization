@@ -103,6 +103,58 @@ Every study and official recommendation used in this guide, in one place. Each l
 - **Cold showers boost your immune system:** Cain and others (2025). [Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis](https://pubmed.ncbi.nlm.nih.gov/39879231/). *PloS one*.
 - **Sauna is good for the heart:** Laukkanen and others (2015). [Association between sauna bathing and fatal cardiovascular and all-cause mortality events](https://pubmed.ncbi.nlm.nih.gov/25705824/). *JAMA internal medicine*.
 
+## Trusted health websites
+
+### Sleep: read more
+
+- [About sleep](https://www.cdc.gov/sleep/about/index.html) (CDC)
+- [Insomnia](https://www.nhs.uk/conditions/insomnia/) (NHS)
+- [Sleep apnea](https://www.nhlbi.nih.gov/health/sleep-apnea) (NIH)
+- [What too little sleep does](https://www.nhlbi.nih.gov/health/sleep-deprivation) (NIH)
+- [Healthy sleep](https://medlineplus.gov/healthysleep.html) (MedlinePlus)
+
+### Food: read more
+
+- [Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet) (WHO)
+- [Eating less salt](https://www.who.int/news-room/fact-sheets/detail/sodium-reduction) (WHO)
+- [Healthy Eating Plate](https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/) (Harvard)
+- [The Eatwell Guide](https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/) (NHS)
+- [How to get more fiber](https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/) (NHS)
+
+### Movement: read more
+
+- [Physical activity](https://www.who.int/news-room/fact-sheets/detail/physical-activity) (WHO)
+- [How much movement adults need](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html) (CDC)
+- [Exercise for ages 19 to 64](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/) (NHS)
+- [Preventing falls](https://www.cdc.gov/falls/prevention/index.html) (CDC)
+- [Falls and broken bones in older adults](https://www.nia.nih.gov/health/falls-and-falls-prevention/falls-and-fractures-older-adults-causes-and-prevention) (NIH)
+
+### Focus: read more
+
+- [How to study smarter](https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/) (University of North Carolina)
+
+### Calm: read more
+
+- [Caring for your mental health](https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health) (NIH)
+- [Depression](https://www.who.int/news-room/fact-sheets/detail/depression) (WHO)
+- [Breathing exercises for stress](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/) (NHS)
+- [5 steps to mental wellbeing](https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/) (NHS)
+
+### Long life: read more
+
+- [Free help to stop smoking](https://smokefree.gov/) (Smokefree.gov)
+- [Tobacco](https://www.who.int/news-room/fact-sheets/detail/tobacco) (WHO)
+- [High blood pressure](https://www.who.int/news-room/fact-sheets/detail/hypertension) (WHO)
+- [Alcohol](https://www.who.int/news-room/fact-sheets/detail/alcohol) (WHO)
+- [Cholesterol](https://www.cdc.gov/cholesterol/about/index.html) (CDC)
+- [Vaccines for adults](https://www.cdc.gov/vaccines-adults/recommended-vaccines/index.html) (CDC)
+- [Cancer screening](https://www.cancer.gov/about-cancer/screening) (NIH)
+- [Recommended health checks](https://uspstf.ahrq.gov/uspstf/recommendation-topics/uspstf-a-and-b-recommendations) (US Task Force)
+- [Air pollution](https://www.who.int/news-room/fact-sheets/detail/ambient-%28outdoor%29-air-quality-and-health) (WHO)
+- [Teeth and gums](https://www.who.int/news-room/fact-sheets/detail/oral-health) (WHO)
+- [Protecting your skin from the sun](https://www.cdc.gov/skin-cancer/prevention/index.html) (CDC)
+- [Healthy aging](https://www.nia.nih.gov/health/healthy-aging/what-do-we-know-about-healthy-aging) (NIH)
+
 ---
 
 Found a newer or better study? [Tell us](https://github.com/ckgiri/HumanEngineOptimization/issues). [Back to the start](README.md)

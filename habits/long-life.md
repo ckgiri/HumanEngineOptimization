@@ -159,6 +159,21 @@ These ten protect you from the biggest risks. Most of them need one decision or 
 
 > **Be careful:** A new spot, or one that changes or bleeds, needs a doctor.
 
+## Read more from trusted sources
+
+- [Free help to stop smoking](https://smokefree.gov/) (Smokefree.gov)
+- [Tobacco](https://www.who.int/news-room/fact-sheets/detail/tobacco) (WHO)
+- [High blood pressure](https://www.who.int/news-room/fact-sheets/detail/hypertension) (WHO)
+- [Alcohol](https://www.who.int/news-room/fact-sheets/detail/alcohol) (WHO)
+- [Cholesterol](https://www.cdc.gov/cholesterol/about/index.html) (CDC)
+- [Vaccines for adults](https://www.cdc.gov/vaccines-adults/recommended-vaccines/index.html) (CDC)
+- [Cancer screening](https://www.cancer.gov/about-cancer/screening) (NIH)
+- [Recommended health checks](https://uspstf.ahrq.gov/uspstf/recommendation-topics/uspstf-a-and-b-recommendations) (US Task Force)
+- [Air pollution](https://www.who.int/news-room/fact-sheets/detail/ambient-%28outdoor%29-air-quality-and-health) (WHO)
+- [Teeth and gums](https://www.who.int/news-room/fact-sheets/detail/oral-health) (WHO)
+- [Protecting your skin from the sun](https://www.cdc.gov/skin-cancer/prevention/index.html) (CDC)
+- [Healthy aging](https://www.nia.nih.gov/health/healthy-aging/what-do-we-know-about-healthy-aging) (NIH)
+
 ---
 
 [What do Strong, Medium and Early mean?](../README.md#how-sure-are-we) · [Popular health claims, checked](../guides/health-claims-checked.md) · [Next: Sleep](sleep.md) · [Back to the start](../README.md)
